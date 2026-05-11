@@ -1,0 +1,15 @@
+version: 1.0.0
+description: INA219 Driver by TNY Robotics
+url: https://github.com/TNY-Robotics/ina219-esp-idf
+repository: https://github.com/TNY-Robotics/ina219-esp-idf
+issues: https://github.com/TNY-Robotics/ina219-esp-idf
+maintainers:
+  - "TNY Robotics <contact@tny-robotics.com>"
+tags:
+  - INA219
+  - current
+  - voltage
+  - power
+  - i2c
+  - driver
+  - esp-idf
